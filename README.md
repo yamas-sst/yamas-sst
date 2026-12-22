@@ -12,8 +12,8 @@ $ agent status
 building    VMS and People tool two-way sync
 shipping    Ops Hub modules for intake, POs and invoicing
 next        Unified read-only data lake feeds
-countdown   ATS cutover in 42 days
-refreshed   2026-12-21 20:13 UTC
+countdown   ATS cutover in 41 days
+refreshed   2026-12-22 17:58 UTC
 ```
 <!--NOW:END-->
 
